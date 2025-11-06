@@ -1,0 +1,55 @@
+models:
+  - name: deepseek-r1
+    url: https://api.huiyan-ai.cn/v1
+    key: sk-zAqRcGQl9zkxezF0YwVcLVFcRtkSS5yKg75J0Cukfm8w0DMe
+    version: v1.0
+    meta:
+      tags: [openai, think]
+      status: 可用
+      qps: 200
+      cost: 16
+  - name: deepseek-chat
+    url: https://api.huiyan-ai.cn/v1
+    key: sk-zAqRcGQl9zkxezF0YwVcLVFcRtkSS5yKg75J0Cukfm8w0DMe
+    version: v1.0
+    meta:
+      tags: [openai, economy]
+      status: 可用
+      qps: 200
+      cost: 0.14
+  - name: GLM-4-Flash
+    url: https://open.bigmodel.cn/api/paas/v4
+    key: 2eb40c7bb8e4d22b389cd9ada5a8d6cc.bAbE6g6y71TeC0on
+    version: v1.0
+    meta:
+      tags: [glm, zh]
+      status: 可用
+      qps: 200
+      cost: 0
+  - name: GLM-4-Flash-250414
+    url: https://open.bigmodel.cn/api/paas/v4
+    key: 2eb40c7bb8e4d22b389cd9ada5a8d6cc.bAbE6g6y71TeC0on
+    version: v1.0
+    meta:
+      tags: [glm, zh]
+      status: 可用
+      qps: 20
+      cost: 0
+  - name: GLM-4.5-flash
+    url: https://open.bigmodel.cn/api/paas/v4
+    key: 2eb40c7bb8e4d22b389cd9ada5a8d6cc.bAbE6g6y71TeC0on
+    version: v1.0
+    meta:
+      tags: [glm, zh]
+      status: 可用
+      qps: 10
+      cost: 0
+  - name: ep-20250327184200-j5g84
+    url: https://ark.cn-beijing.volces.com/api/v3/
+    key: 9f91650f-3f9b-4f41-9347-3f8fc7fc01f7
+    version: v1.0
+    meta:
+      tags: [economy, batch]
+      status: 可用
+      qps: 500
+      cost: 2

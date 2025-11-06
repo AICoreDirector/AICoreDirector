@@ -7,7 +7,7 @@ models:
       tags: [openai, gpt4]
       status: 可用
       qps: 2
-      cost: 0.002
+      cost: 16
   - name: GLM-4-Flash
     url: https://open.bigmodel.cn/api/paas/v4
     key: 2eb40c7bb8e4d22b389cd9ada5a8d6cc.bAbE6g6y71TeC0on
@@ -16,7 +16,25 @@ models:
       tags: [glm, zh]
       status: 可用
       qps: 2
-      cost: 0.001
+      cost: 0
+  - name: GLM-4-Flash-250414
+    url: https://open.bigmodel.cn/api/paas/v4
+    key: 2eb40c7bb8e4d22b389cd9ada5a8d6cc.bAbE6g6y71TeC0on
+    version: v1.0
+    meta:
+      tags: [glm, zh]
+      status: 可用
+      qps: 2
+      cost: 0
+  - name: GLM-4.5-flash
+    url: https://open.bigmodel.cn/api/paas/v4
+    key: 2eb40c7bb8e4d22b389cd9ada5a8d6cc.bAbE6g6y71TeC0on
+    version: v1.0
+    meta:
+      tags: [glm, zh]
+      status: 可用
+      qps: 2
+      cost: 0
   - name: ep-20250327184200-j5g84
     url: https://ark.cn-beijing.volces.com/api/v3/
     key: 9f91650f-3f9b-4f41-9347-3f8fc7fc01f7
@@ -25,4 +43,4 @@ models:
       tags: [economy, batch]
       status: 可用
       qps: 2
-      cost: 0.0005
+      cost: 2
